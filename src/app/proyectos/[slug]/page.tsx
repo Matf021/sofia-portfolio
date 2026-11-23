@@ -96,6 +96,11 @@ export default async function ProjectPage({ params }: Props) {
                                 {" · "}
                                 {project.period}
                             </p>
+                            {slug === "presencia-eterea" && (
+                                <p className="mt-2 text-sm text-white/60">
+                                    Para: Fuego Design Studio.
+                                </p>
+                            )}
                         </div>
                     </ScrollReveal>
 

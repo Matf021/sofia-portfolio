@@ -37,4 +37,19 @@ export const projectThemes = {
     accentText: "text-[#93CED4]",
   },
 
+  toycycles: {
+    heroBackground: "bg-[#633B48]",
+    finalBackground: "bg-[#472D38]",
+    processBackground: "bg-[#F0E4DB]",
+    accentText: "text-[#F0B99B]",
+  },
+
+  "presencia-eterea": {
+    heroBackground: "bg-[#291C1B]",
+    finalBackground: "bg-[#1D1515]",
+    processBackground: "bg-[#E7DED3]",
+    accentText: "text-[#D99962]",
+  },
+
+
 } satisfies Record<CaseStudySlug, ProjectTheme>;
