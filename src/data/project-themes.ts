@@ -29,4 +29,12 @@ export const projectThemes = {
     processBackground: "bg-[#E9E0D3]",
     accentText: "text-[#E0BA83]",
   },
+
+  bluemetrics: {
+    heroBackground: "bg-[#102B3A]",
+    finalBackground: "bg-[#173B4B]",
+    processBackground: "bg-[#DDE8EB]",
+    accentText: "text-[#93CED4]",
+  },
+
 } satisfies Record<CaseStudySlug, ProjectTheme>;

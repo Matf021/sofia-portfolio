@@ -252,7 +252,6 @@ export default async function ProjectPage({ params }: Props) {
 
                         <h2 className="mb-12 mt-5 max-w-4xl text-4xl font-light md:text-6xl">
                             {project.finalProduct}
-                            <span className={theme.accentText}>.</span>
                         </h2>
                     </ScrollReveal>
 

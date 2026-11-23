@@ -175,6 +175,61 @@ export const caseStudies = {
         finalProduct:
             "Producto final: sistema de mobiliario doméstico.",
     },
+
+
+    bluemetrics: {
+        title: "BlueMetrics",
+        category: "Monitor oceanográfico",
+        period: "2025-2",
+
+        collaborators: [
+            "Sofía Gutiérrez Bohórquez",
+        ],
+
+        introduction:
+            "Barreras tecnológicas en el monitoreo oceánico.",
+
+        challenge:
+            "Desarrollar una solución portátil y accesible para el monitoreo de variables marinas en contextos costeros.",
+
+        referenceLabel: "Puntos de dolor:",
+        technicalReferences:
+            "Costos, accesibilidad en campo, información dispersa.",
+
+        geometry:
+            "Exploración morfológica: metodología ideación 16.",
+
+        processDetailHeading: "Experimentación tridimensional.",
+
+        construction:
+            "Morfología potencial.",
+
+        detailNotes: [
+            "Hardware",
+            "Control de:",
+            "pH",
+            "Temperatura",
+            "Salinidad",
+            "Software",
+        ],
+
+        techniques: [
+            "Ilustración digital y modelado 3D",
+            "Programación en C++ / Sensórica electroquímica.",
+            "Diseño de interfaes (UI/UX)",
+            "Planimetría CAD.",
+        ],
+
+        images: {
+            hero: "/images/projects/bluemetrics.png",
+            process: "/images/projects/bluemetrics/process.webp",
+            final: "/images/projects/bluemetrics/final.webp",
+        },
+
+        finalProduct:
+            "Producto final: sistema portátil de monitoreo marino.",
+    },
+
 } satisfies Record<string, CaseStudy>;
 
 export type CaseStudySlug = keyof typeof caseStudies;
