@@ -22,14 +22,20 @@ export default function RenderingLightbox({
   const dialogRef = useRef<HTMLDialogElement>(null);
   const rendering = renderings[activeIndex];
 
+  // Open the native modal once mounted.
   useEffect(() => {
     const dialog = dialogRef.current;
+
     if (!dialog) return;
 
-    dialog.showModal();
+    if (!dialog.open) {
+      dialog.showModal();
+    }
 
     return () => {
-      if (dialog.open) dialog.close();
+      if (dialog.open) {
+        dialog.close();
+      }
     };
   }, []);
 
@@ -40,10 +46,14 @@ export default function RenderingLightbox({
   };
 
   const next = () => {
-    onChange((activeIndex + 1) % renderings.length);
+    onChange(
+      (activeIndex + 1) % renderings.length
+    );
   };
 
-  const handleKeyDown = (event: KeyboardEvent) => {
+  const handleKeyDown = (
+    event: KeyboardEvent<HTMLDialogElement>
+  ) => {
     if (event.key === "ArrowLeft") {
       event.preventDefault();
       previous();
@@ -66,11 +76,11 @@ export default function RenderingLightbox({
         event.preventDefault();
         onClose();
       }}
-      onClose={onClose}
-      className="fixed inset-0 m-auto h-[100dvh] max-h-none w-screen max-w-none bg-[#100E0E] p-0 text-white backdrop:bg-black/90"
+      className="fixed inset-0 m-auto h-[100dvh] max-h-none w-screen max-w-none border-0 bg-[#100E0E] p-0 text-white backdrop:bg-black/90"
     >
       <div className="flex h-full flex-col px-4 py-5 md:px-10">
-        {/* TOP CONTROLS */}
+
+        {/* HEADER */}
         <header className="flex shrink-0 items-center justify-between gap-4">
           <p className="text-xs uppercase tracking-[0.2em] text-[#C7AC60]">
             Renderizado / Visor
@@ -95,11 +105,10 @@ export default function RenderingLightbox({
             fill
             sizes="100vw"
             className="object-contain"
-            priority
           />
         </div>
 
-        {/* BOTTOM CONTROLS */}
+        {/* FOOTER */}
         <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-white/15 pt-5">
           <button
             type="button"
