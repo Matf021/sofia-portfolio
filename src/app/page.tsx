@@ -3,6 +3,7 @@ import PortfolioWordmark from "@/components/PortfolioWordmark";
 import { projects } from "@/data/projects";
 import AboutSection from "@/components/AboutSection";
 import ScrollReveal from "@/components/ScrollReveal";
+import ContactSection from "@/components/ContactSection";
 import Link from "next/link";
 
 export default function Home() {
@@ -90,6 +91,9 @@ export default function Home() {
           </ScrollReveal>
         </div>
       </section>
+
+      {/* CONTACT */}
+      <ContactSection />
 
     </main>
   );

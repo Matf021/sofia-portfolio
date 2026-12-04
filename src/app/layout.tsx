@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 import { Urbanist } from "next/font/google";
 import "./globals.css";
+import SiteNavigation from "@/components/SiteNavigation";
 
 const urbanist = Urbanist({
   subsets: ["latin"],
@@ -26,9 +27,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
-      <body
-        className={`${urbanist.variable} min-h-screen antialiased`}
-      >
+      <body className={`${urbanist.variable} min-h-screen antialiased`}>
+        <SiteNavigation />
         {children}
       </body>
     </html>

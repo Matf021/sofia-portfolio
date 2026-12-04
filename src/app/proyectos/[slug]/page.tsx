@@ -58,22 +58,6 @@ export default async function ProjectPage({ params }: Props) {
 
     return (
         <main>
-            {/* HEADER */}
-            <header className="absolute inset-x-0 top-0 z-20 px-6 py-7 md:px-12">
-                <div className="mx-auto flex max-w-7xl items-center justify-between">
-                    <Link
-                        href="/#proyectos"
-                        className="text-sm text-white/80 transition-colors hover:text-white"
-                    >
-                        ← Volver a proyectos
-                    </Link>
-
-                    <span className="text-xs uppercase tracking-[0.2em] text-white/60">
-                        Portafolio / 2026
-                    </span>
-                </div>
-            </header>
-
             {/* HERO */}
             <section
                 className={`${theme.heroBackground} px-6 pb-16 pt-32 text-white md:px-12 md:pb-28`}
@@ -275,7 +259,7 @@ export default async function ProjectPage({ params }: Props) {
                     </ScrollReveal>
                 </div>
             </section>
-            
+
             {/* NEXT PROJECT */}
             <NextProject currentSlug={slug} />
 

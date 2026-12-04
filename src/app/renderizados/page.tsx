@@ -14,22 +14,6 @@ export default function RenderizadosPage() {
     return (
         <main className="min-h-screen bg-[#171515] text-white">
 
-            {/* NAVIGATION */}
-            <header className="px-6 py-8 md:px-12">
-                <nav className="mx-auto flex max-w-7xl items-center justify-between gap-6">
-                    <Link
-                        href="/"
-                        className="text-sm text-white/70 transition-colors hover:text-white"
-                    >
-                        ← Volver al portafolio
-                    </Link>
-
-                    <span className="text-xs uppercase tracking-[0.2em] text-[#C7AC60]">
-                        Sofía Gutiérrez Bohórquez / 2026
-                    </span>
-                </nav>
-            </header>
-
             {/* EDITORIAL HERO */}
             <section className="px-6 pb-20 pt-20 md:px-12 md:pb-32 md:pt-32">
                 <div className="mx-auto max-w-7xl">
