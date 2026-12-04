@@ -8,6 +8,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { caseStudies } from "@/data/case-studies";
 import LightLaboratory from "@/components/experiments/LightLaboratory";
 import { projectThemes } from "@/data/project-themes";
+import NextProject from "@/components/NextProject";
 
 type Props = {
     params: Promise<{ slug: string }>;
@@ -274,6 +275,9 @@ export default async function ProjectPage({ params }: Props) {
                     </ScrollReveal>
                 </div>
             </section>
+            
+            {/* NEXT PROJECT */}
+            <NextProject currentSlug={slug} />
 
             {/* FOOTER */}
             <footer className="px-6 py-16 md:px-12">
